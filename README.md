@@ -1,15 +1,36 @@
-# ACME School — plataforma de exámenes (versión original)
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="ACME School" width="100%"/>
+</a>
+
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-4338CA?style=for-the-badge&logo=javascript&logoColor=white)
+![Web Components](https://img.shields.io/badge/Web_Components-Shadow_DOM-4338CA?style=for-the-badge&logo=webcomponentsdotorg&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-4338CA?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-4338CA?style=for-the-badge&logo=css&logoColor=white)
+![localStorage](https://img.shields.io/badge/persistencia-localStorage-4338CA?style=for-the-badge)
+
+**Crea exámenes y resuélvelos con cuenta atrás.**<br/>
+La versión original, con el historial de desarrollo completo.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Aplicación web en **JavaScript puro**, sin frameworks, para **crear exámenes** y **resolverlos con cuenta atrás**. Tiene inicio de sesión, registro de usuarios y calificación automática con desglose de respuestas.
 
 Es la **versión original** del proyecto: aquí está el historial de desarrollo completo (16 commits). La versión comentada línea a línea está en [`examen`](https://github.com/Eidan210/examen) y la que añade el informe de estadísticas con prueba unitaria, en [`ExamenJS`](https://github.com/Eidan210/ExamenJS).
-
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Web Components](https://img.shields.io/badge/Web_Components-Shadow_DOM-29ABE2?style=flat-square&logo=webcomponentsdotorg&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![localStorage](https://img.shields.io/badge/persistencia-localStorage-555555?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/ProyectoJavaScript?style=flat-square&label=último%20commit)
 
 ![Examen en curso con temporizador](docs/realizar-examen.webp)
 
@@ -88,6 +109,7 @@ Proyecto JavaScript/
 - **Validar antes de guardar:** campos obligatorios, tiempo positivo y una respuesta correcta por pregunta.
 - **Límite conocido:** las contraseñas se guardan en texto plano en `localStorage` porque no hay backend. Es aceptable para practicar, no para producción.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
